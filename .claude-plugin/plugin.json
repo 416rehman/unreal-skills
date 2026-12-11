@@ -1,6 +1,6 @@
 {
   "name": "unreal-5-9",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "description": "Seven skills for UE 5.9: editor MCP setup and Python, Blueprints, materials, Niagara, PCG, World Partition and navigation, and profiling.",
   "author": {
     "name": "416rehman",

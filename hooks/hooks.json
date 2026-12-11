@@ -1,14 +1,33 @@
 {
-  "description": "Stop text editing tools from writing Unreal binary assets.",
+  "description": "Stop text editing tools from writing Unreal binary assets. Each handler only starts for .uasset or .umap paths.",
   "hooks": {
     "PreToolUse": [
       {
-        "matcher": "Edit|MultiEdit|Write|NotebookEdit",
+        "matcher": "Edit|Write",
         "hooks": [
           {
             "type": "command",
             "command": "sh \"${CLAUDE_PLUGIN_ROOT}/hooks/block-binary-asset-edits.sh\"",
-            "timeout": 10
+            "if": "Edit(**/*.uasset)",
+            "timeout": 30
+          },
+          {
+            "type": "command",
+            "command": "sh \"${CLAUDE_PLUGIN_ROOT}/hooks/block-binary-asset-edits.sh\"",
+            "if": "Edit(**/*.umap)",
+            "timeout": 30
+          },
+          {
+            "type": "command",
+            "command": "sh \"${CLAUDE_PLUGIN_ROOT}/hooks/block-binary-asset-edits.sh\"",
+            "if": "Write(**/*.uasset)",
+            "timeout": 30
+          },
+          {
+            "type": "command",
+            "command": "sh \"${CLAUDE_PLUGIN_ROOT}/hooks/block-binary-asset-edits.sh\"",
+            "if": "Write(**/*.umap)",
+            "timeout": 30
           }
         ]
       }
