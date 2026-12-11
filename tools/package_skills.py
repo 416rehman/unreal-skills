@@ -1,4 +1,4 @@
-"""Build both agent layouts from .agents/skills in this checkout."""
+"""Build a ZIP with the .agents and .claude skill layouts from skills/ in this checkout."""
 
 import argparse
 from pathlib import Path
@@ -6,7 +6,7 @@ from zipfile import ZIP_DEFLATED, ZipFile, ZipInfo
 
 
 ROOT = Path(__file__).resolve().parents[1]
-SKILLS = ROOT / ".agents" / "skills"
+SKILLS = ROOT / "skills"
 
 
 def bundle_files():

@@ -1,0 +1,18 @@
+{
+  "name": "unreal-skills",
+  "owner": {
+    "name": "416rehman",
+    "url": "https://github.com/416rehman"
+  },
+  "description": "Agent skills for working with an Unreal Engine 5.9 editor over MCP.",
+  "plugins": [
+    {
+      "name": "unreal-5-9",
+      "description": "Seven skills for UE 5.9: editor MCP setup and Python, Blueprints, materials, Niagara, PCG, World Partition and navigation, and profiling.",
+      "source": "./",
+      "homepage": "https://github.com/416rehman/unreal-skills",
+      "license": "MIT",
+      "category": "development"
+    }
+  ]
+}

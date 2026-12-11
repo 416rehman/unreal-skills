@@ -1,0 +1,13 @@
+{
+  "name": "unreal-5-9",
+  "version": "1.0.0",
+  "description": "Seven skills for UE 5.9: editor MCP setup and Python, Blueprints, materials, Niagara, PCG, World Partition and navigation, and profiling.",
+  "author": {
+    "name": "416rehman",
+    "url": "https://github.com/416rehman"
+  },
+  "homepage": "https://github.com/416rehman/unreal-skills",
+  "repository": "https://github.com/416rehman/unreal-skills",
+  "license": "MIT",
+  "keywords": ["unreal", "unreal-engine", "ue5", "mcp", "gamedev"]
+}
