@@ -1,0 +1,771 @@
+{
+  "engineVersion": "5.9.0-61469031",
+  "scope": "Descriptors under Engine/Plugins/Experimental/Toolsets plus selected dependent or adjacent providers. Paths are relative to Engine.",
+  "toolsetDirectoryCount": 47,
+  "aggregatorDependencyCount": 43,
+  "plugins": [
+    {
+      "name": "AgentPluginToolset",
+      "descriptor": "Plugins/Experimental/Toolsets/AgentPluginToolset/AgentPluginToolset.uplugin",
+      "modules": [
+        {
+          "name": "AgentPluginToolset",
+          "type": "EditorAndProgram"
+        },
+        {
+          "name": "AgentPluginToolsetEditor",
+          "type": "EditorNoCommandlet"
+        },
+        {
+          "name": "AgentPluginToolsetTests",
+          "type": "Editor"
+        }
+      ],
+      "allToolsetsDependency": {
+        "Enabled": true
+      }
+    },
+    {
+      "name": "AIModuleToolset",
+      "descriptor": "Plugins/Experimental/Toolsets/AIModuleToolset/AIModuleToolset.uplugin",
+      "modules": [
+        {
+          "name": "AIModuleToolset",
+          "type": "Editor"
+        }
+      ],
+      "allToolsetsDependency": {
+        "Enabled": true
+      }
+    },
+    {
+      "name": "AllMetaHumanToolsets",
+      "descriptor": "Plugins/Experimental/Toolsets/AllMetaHumanToolsets/AllMetaHumanToolsets.uplugin",
+      "modules": []
+    },
+    {
+      "name": "AllToolsets",
+      "descriptor": "Plugins/Experimental/Toolsets/AllToolsets/AllToolsets.uplugin",
+      "modules": []
+    },
+    {
+      "name": "AnimationAssistantToolset",
+      "descriptor": "Plugins/Experimental/Toolsets/AnimationAssistantToolset/AnimationAssistantToolset.uplugin",
+      "modules": [
+        {
+          "name": "AnimationAssistantToolset",
+          "type": "Editor"
+        }
+      ],
+      "allToolsetsDependency": {
+        "Enabled": true
+      }
+    },
+    {
+      "name": "AnimBlueprintToolset",
+      "descriptor": "Plugins/Experimental/Toolsets/AnimBlueprintToolset/AnimBlueprintToolset.uplugin",
+      "modules": [
+        {
+          "name": "AnimBlueprintToolset",
+          "type": "Editor"
+        }
+      ],
+      "allToolsetsDependency": {
+        "Enabled": true
+      }
+    },
+    {
+      "name": "AutomationTestToolset",
+      "descriptor": "Plugins/Experimental/Toolsets/AutomationTestToolset/AutomationTestToolset.uplugin",
+      "modules": [
+        {
+          "name": "AutomationTestToolset",
+          "type": "Editor"
+        },
+        {
+          "name": "AutomationTestToolsetTests",
+          "type": "Editor"
+        }
+      ],
+      "allToolsetsDependency": {
+        "Enabled": true
+      }
+    },
+    {
+      "name": "BlueprintToolsets",
+      "descriptor": "Plugins/Experimental/Toolsets/BlueprintToolsets/BlueprintToolsets.uplugin",
+      "modules": [
+        {
+          "name": "BlueprintToolsets",
+          "type": "Editor"
+        }
+      ],
+      "allToolsetsDependency": {
+        "Enabled": true
+      }
+    },
+    {
+      "name": "CaptureManagerToolset",
+      "descriptor": "Plugins/Experimental/Toolsets/CaptureManagerToolset/CaptureManagerToolset.uplugin",
+      "modules": [
+        {
+          "name": "CaptureManagerToolset",
+          "type": "Editor"
+        }
+      ]
+    },
+    {
+      "name": "ChaosClothAssetToolset",
+      "descriptor": "Plugins/Experimental/Toolsets/ChaosClothAssetToolset/ChaosClothAssetToolset.uplugin",
+      "modules": [
+        {
+          "name": "ChaosClothAssetToolset",
+          "type": "Editor"
+        }
+      ],
+      "allToolsetsDependency": {
+        "Enabled": true
+      }
+    },
+    {
+      "name": "CheatsToolset",
+      "descriptor": "Plugins/Experimental/Toolsets/CheatsToolset/CheatsToolset.uplugin",
+      "modules": [
+        {
+          "name": "CheatsToolset",
+          "type": "Editor"
+        }
+      ],
+      "allToolsetsDependency": {
+        "Enabled": true
+      }
+    },
+    {
+      "name": "CommonUIToolset",
+      "descriptor": "Plugins/Experimental/Toolsets/CommonUIToolset/CommonUIToolset.uplugin",
+      "modules": [
+        {
+          "name": "CommonUIToolset",
+          "type": "Editor"
+        }
+      ],
+      "allToolsetsDependency": {
+        "Enabled": true
+      }
+    },
+    {
+      "name": "ConfigSettingsToolset",
+      "descriptor": "Plugins/Experimental/Toolsets/ConfigSettingsToolset/ConfigSettingsToolset.uplugin",
+      "modules": [
+        {
+          "name": "ConfigSettingsToolset",
+          "type": "Editor"
+        }
+      ],
+      "allToolsetsDependency": {
+        "Enabled": true
+      }
+    },
+    {
+      "name": "ConversationToolset",
+      "descriptor": "Plugins/Experimental/Toolsets/ConversationToolset/ConversationToolset.uplugin",
+      "modules": [
+        {
+          "name": "ConversationToolset",
+          "type": "Editor"
+        }
+      ],
+      "allToolsetsDependency": {
+        "Enabled": true
+      }
+    },
+    {
+      "name": "DataflowAgent",
+      "descriptor": "Plugins/Experimental/Toolsets/DataflowAgent/DataflowAgent.uplugin",
+      "modules": [
+        {
+          "name": "DataflowAgent",
+          "type": "Editor"
+        }
+      ],
+      "allToolsetsDependency": {
+        "Enabled": true
+      }
+    },
+    {
+      "name": "DataRegistryToolset",
+      "descriptor": "Plugins/Experimental/Toolsets/DataRegistryToolset/DataRegistryToolset.uplugin",
+      "modules": [
+        {
+          "name": "DataRegistryToolset",
+          "type": "Editor"
+        }
+      ],
+      "allToolsetsDependency": {
+        "Enabled": true
+      }
+    },
+    {
+      "name": "EditorToolset",
+      "descriptor": "Plugins/Experimental/Toolsets/EditorToolset/EditorToolset.uplugin",
+      "modules": [
+        {
+          "name": "EditorToolset",
+          "type": "Editor"
+        }
+      ],
+      "allToolsetsDependency": {
+        "Enabled": true
+      }
+    },
+    {
+      "name": "FileSystemToolset",
+      "descriptor": "Plugins/Experimental/Toolsets/FileSystemToolset/FileSystemToolset.uplugin",
+      "modules": [
+        {
+          "name": "FileSystemToolset",
+          "type": "EditorAndProgram"
+        },
+        {
+          "name": "FileSystemToolsetTests",
+          "type": "Editor"
+        }
+      ],
+      "allToolsetsDependency": {
+        "Enabled": true
+      }
+    },
+    {
+      "name": "GameFeaturesToolset",
+      "descriptor": "Plugins/Experimental/Toolsets/GameFeaturesToolset/GameFeaturesToolset.uplugin",
+      "modules": [
+        {
+          "name": "GameFeaturesToolset",
+          "type": "Editor"
+        }
+      ],
+      "allToolsetsDependency": {
+        "Enabled": true
+      }
+    },
+    {
+      "name": "GameplayTagsToolset",
+      "descriptor": "Plugins/Experimental/Toolsets/GameplayTagsToolset/GameplayTagsToolset.uplugin",
+      "modules": [
+        {
+          "name": "GameplayTagsToolset",
+          "type": "Editor"
+        }
+      ],
+      "allToolsetsDependency": {
+        "Enabled": true
+      }
+    },
+    {
+      "name": "GASToolsets",
+      "descriptor": "Plugins/Experimental/Toolsets/GASToolsets/GASToolsets.uplugin",
+      "modules": [
+        {
+          "name": "GASToolsets",
+          "type": "Editor"
+        }
+      ],
+      "allToolsetsDependency": {
+        "Enabled": true
+      }
+    },
+    {
+      "name": "GeometryToolset",
+      "descriptor": "Plugins/Experimental/Toolsets/GeometryToolset/GeometryToolset.uplugin",
+      "modules": [
+        {
+          "name": "GeometryToolset",
+          "type": "Editor"
+        }
+      ]
+    },
+    {
+      "name": "InputToolset",
+      "descriptor": "Plugins/Experimental/Toolsets/InputToolset/InputToolset.uplugin",
+      "modules": [
+        {
+          "name": "InputToolset",
+          "type": "Runtime"
+        }
+      ],
+      "allToolsetsDependency": {
+        "Enabled": true
+      }
+    },
+    {
+      "name": "KnowledgeBaseToolset",
+      "descriptor": "Plugins/Experimental/Toolsets/KnowledgeBaseToolset/KnowledgeBaseToolset.uplugin",
+      "modules": [
+        {
+          "name": "KnowledgeBaseToolset",
+          "type": "Editor"
+        }
+      ]
+    },
+    {
+      "name": "LiveCodingToolset",
+      "descriptor": "Plugins/Experimental/Toolsets/LiveCodingToolset/LiveCodingToolset.uplugin",
+      "modules": [
+        {
+          "name": "LiveCodingToolset",
+          "type": "Editor"
+        },
+        {
+          "name": "LiveCodingToolsetTests",
+          "type": "Editor"
+        }
+      ],
+      "allToolsetsDependency": {
+        "Enabled": true
+      }
+    },
+    {
+      "name": "MCPClientToolset",
+      "descriptor": "Plugins/Experimental/Toolsets/MCPClientToolset/MCPClientToolset.uplugin",
+      "modules": [
+        {
+          "name": "MCPClientToolset",
+          "type": "EditorAndProgram"
+        },
+        {
+          "name": "MCPClientToolsetEditor",
+          "type": "Editor"
+        }
+      ],
+      "allToolsetsDependency": {
+        "Enabled": true,
+        "Optional": true
+      }
+    },
+    {
+      "name": "MediaToolset",
+      "descriptor": "Plugins/Experimental/Toolsets/MediaToolset/MediaToolset.uplugin",
+      "modules": [
+        {
+          "name": "MediaToolsetVideo",
+          "type": "RuntimeAndProgram"
+        },
+        {
+          "name": "MediaToolset",
+          "type": "EditorAndProgram"
+        }
+      ],
+      "allToolsetsDependency": {
+        "Enabled": true
+      }
+    },
+    {
+      "name": "MetaHumanGenerator",
+      "descriptor": "Plugins/Experimental/Toolsets/MetaHumanGenerator/MetaHumanGenerator.uplugin",
+      "modules": [
+        {
+          "name": "MetaHumanGenerator",
+          "type": "Editor"
+        }
+      ]
+    },
+    {
+      "name": "MetaSoundToolset",
+      "descriptor": "Plugins/Experimental/Toolsets/MetaSoundToolset/MetaSoundToolset.uplugin",
+      "modules": [
+        {
+          "name": "MetaSoundToolset",
+          "type": "Editor"
+        }
+      ],
+      "allToolsetsDependency": {
+        "Enabled": true
+      }
+    },
+    {
+      "name": "MovieRenderPipelineToolset",
+      "descriptor": "Plugins/Experimental/Toolsets/MovieRenderPipelineToolset/MovieRenderPipelineToolset.uplugin",
+      "modules": [],
+      "allToolsetsDependency": {
+        "Enabled": true,
+        "Optional": true
+      }
+    },
+    {
+      "name": "MutableAgentSkills",
+      "descriptor": "Plugins/Experimental/Toolsets/MutableAgentSkills/MutableAgentSkills.uplugin",
+      "modules": [
+        {
+          "name": "MutableAgentSkills",
+          "type": "Editor"
+        }
+      ],
+      "allToolsetsDependency": {
+        "Enabled": true
+      }
+    },
+    {
+      "name": "MVVMToolset",
+      "descriptor": "Plugins/Experimental/Toolsets/MVVMToolset/MVVMToolset.uplugin",
+      "modules": [
+        {
+          "name": "MVVMToolset",
+          "type": "Editor"
+        }
+      ],
+      "allToolsetsDependency": {
+        "Enabled": true
+      }
+    },
+    {
+      "name": "NavMeshToolset",
+      "descriptor": "Plugins/Experimental/Toolsets/NavMeshToolset/NavMeshToolset.uplugin",
+      "modules": [
+        {
+          "name": "NavMeshToolset",
+          "type": "Runtime"
+        },
+        {
+          "name": "NavMeshToolsetTests",
+          "type": "Editor"
+        }
+      ],
+      "allToolsetsDependency": {
+        "Enabled": true
+      }
+    },
+    {
+      "name": "NiagaraToolsets",
+      "descriptor": "Plugins/Experimental/Toolsets/NiagaraToolsets/NiagaraToolsets.uplugin",
+      "modules": [
+        {
+          "name": "NiagaraToolsets",
+          "type": "Editor"
+        }
+      ],
+      "allToolsetsDependency": {
+        "Enabled": true
+      }
+    },
+    {
+      "name": "PCGToolset",
+      "descriptor": "Plugins/Experimental/Toolsets/PCGToolset/PCGToolset.uplugin",
+      "modules": [
+        {
+          "name": "PCGToolset",
+          "type": "Editor"
+        }
+      ],
+      "allToolsetsDependency": {
+        "Enabled": true
+      }
+    },
+    {
+      "name": "PerfToolset",
+      "descriptor": "Plugins/Experimental/Toolsets/PerfToolset/PerfToolset.uplugin",
+      "modules": [
+        {
+          "name": "PerfToolset",
+          "type": "Runtime"
+        }
+      ],
+      "allToolsetsDependency": {
+        "Enabled": true
+      }
+    },
+    {
+      "name": "PhysicsToolsets",
+      "descriptor": "Plugins/Experimental/Toolsets/PhysicsToolsets/PhysicsToolsets.uplugin",
+      "modules": [
+        {
+          "name": "PhysicsToolsets",
+          "type": "Editor"
+        }
+      ],
+      "allToolsetsDependency": {
+        "Enabled": true
+      }
+    },
+    {
+      "name": "PluginToolset",
+      "descriptor": "Plugins/Experimental/Toolsets/PluginToolset/PluginToolset.uplugin",
+      "modules": [
+        {
+          "name": "PluginToolset",
+          "type": "Editor"
+        }
+      ],
+      "allToolsetsDependency": {
+        "Enabled": true
+      }
+    },
+    {
+      "name": "RewindDebuggerToolset",
+      "descriptor": "Plugins/Experimental/Toolsets/RewindDebuggerToolset/RewindDebuggerToolset.uplugin",
+      "modules": [
+        {
+          "name": "RewindDebuggerToolset",
+          "type": "Editor"
+        },
+        {
+          "name": "RewindDebuggerVLogToolset",
+          "type": "Editor"
+        },
+        {
+          "name": "RewindDebuggerToolsetTests",
+          "type": "Editor"
+        },
+        {
+          "name": "RewindDebuggerVLogToolsetTests",
+          "type": "Editor"
+        }
+      ],
+      "allToolsetsDependency": {
+        "Enabled": true
+      }
+    },
+    {
+      "name": "SceneCaptureToolset",
+      "descriptor": "Plugins/Experimental/Toolsets/SceneCaptureToolset/SceneCaptureToolset.uplugin",
+      "modules": [
+        {
+          "name": "SceneCaptureToolset",
+          "type": "Runtime"
+        }
+      ],
+      "allToolsetsDependency": {
+        "Enabled": true
+      }
+    },
+    {
+      "name": "SequencerAnimMixerToolset",
+      "descriptor": "Plugins/Experimental/Toolsets/SequencerAnimMixerToolset/SequencerAnimMixerToolset.uplugin",
+      "modules": []
+    },
+    {
+      "name": "ShellToolset",
+      "descriptor": "Plugins/Experimental/Toolsets/ShellToolset/ShellToolset.uplugin",
+      "modules": [
+        {
+          "name": "ShellToolset",
+          "type": "EditorAndProgram"
+        }
+      ],
+      "allToolsetsDependency": {
+        "Enabled": true,
+        "PlatformAllowList": [
+          "Win64"
+        ],
+        "TargetAllowList": [
+          "Editor",
+          "Program"
+        ]
+      }
+    },
+    {
+      "name": "SlateInspectorToolset",
+      "descriptor": "Plugins/Experimental/Toolsets/SlateInspectorToolset/SlateInspectorToolset.uplugin",
+      "modules": [
+        {
+          "name": "SlateInspectorToolset",
+          "type": "Editor"
+        },
+        {
+          "name": "SlateInspectorToolsetTests",
+          "type": "Editor"
+        }
+      ],
+      "allToolsetsDependency": {
+        "Enabled": true
+      }
+    },
+    {
+      "name": "StateTreeToolset",
+      "descriptor": "Plugins/Experimental/Toolsets/StateTreeToolset/StateTreeToolset.uplugin",
+      "modules": [
+        {
+          "name": "StateTreeToolset",
+          "type": "Editor"
+        }
+      ],
+      "allToolsetsDependency": {
+        "Enabled": true
+      }
+    },
+    {
+      "name": "TextureGraphToolset",
+      "descriptor": "Plugins/Experimental/Toolsets/TextureGraphToolset/TextureGraphToolset.uplugin",
+      "modules": [
+        {
+          "name": "TextureGraphToolset",
+          "type": "Editor"
+        }
+      ],
+      "allToolsetsDependency": {
+        "Enabled": true
+      }
+    },
+    {
+      "name": "WidgetStaticAnalysisToolset",
+      "descriptor": "Plugins/Experimental/Toolsets/WidgetStaticAnalysisToolset/WidgetStaticAnalysisToolset.uplugin",
+      "modules": [
+        {
+          "name": "WidgetStaticAnalysisToolset",
+          "type": "Editor"
+        }
+      ],
+      "allToolsetsDependency": {
+        "Enabled": true
+      }
+    },
+    {
+      "name": "WorldConditionsToolset",
+      "descriptor": "Plugins/Experimental/Toolsets/WorldConditionsToolset/WorldConditionsToolset.uplugin",
+      "modules": [
+        {
+          "name": "WorldConditionsToolset",
+          "type": "Editor"
+        }
+      ],
+      "allToolsetsDependency": {
+        "Enabled": true
+      }
+    },
+    {
+      "name": "ModelContextProtocol",
+      "descriptor": "Plugins/Experimental/ModelContextProtocol/ModelContextProtocol.uplugin",
+      "modules": [
+        {
+          "name": "ModelContextProtocol",
+          "type": "Runtime"
+        },
+        {
+          "name": "ModelContextProtocolEngine",
+          "type": "Runtime"
+        },
+        {
+          "name": "ModelContextProtocolEditor",
+          "type": "Editor"
+        },
+        {
+          "name": "ModelContextProtocolTests",
+          "type": "UncookedOnly"
+        },
+        {
+          "name": "ModelContextProtocolEngineTests",
+          "type": "UncookedOnly"
+        },
+        {
+          "name": "ModelContextProtocolEditorTests",
+          "type": "Editor"
+        }
+      ]
+    },
+    {
+      "name": "ToolsetRegistry",
+      "descriptor": "Plugins/Experimental/ToolsetRegistry/ToolsetRegistry.uplugin",
+      "modules": [
+        {
+          "name": "ToolsetRegistry",
+          "type": "RuntimeAndProgram"
+        },
+        {
+          "name": "ToolsetRegistryEngine",
+          "type": "Runtime"
+        },
+        {
+          "name": "ToolsetRegistryEditor",
+          "type": "Editor"
+        }
+      ]
+    },
+    {
+      "name": "Fab",
+      "descriptor": "Plugins/Fab/Fab.uplugin",
+      "modules": [
+        {
+          "name": "Fab",
+          "type": "Editor"
+        },
+        {
+          "name": "FabToolset",
+          "type": "Editor"
+        }
+      ]
+    },
+    {
+      "name": "Niagara",
+      "descriptor": "Plugins/FX/Niagara/Niagara.uplugin",
+      "modules": [
+        {
+          "name": "NiagaraCore",
+          "type": "Runtime"
+        },
+        {
+          "name": "Niagara",
+          "type": "Runtime"
+        },
+        {
+          "name": "NiagaraAnimNotifies",
+          "type": "Runtime"
+        },
+        {
+          "name": "NiagaraShader",
+          "type": "Runtime"
+        },
+        {
+          "name": "NiagaraVertexFactories",
+          "type": "Runtime"
+        },
+        {
+          "name": "NiagaraBlueprintNodes",
+          "type": "UncookedOnly"
+        },
+        {
+          "name": "NiagaraEditor",
+          "type": "Editor"
+        },
+        {
+          "name": "NiagaraEditorWidgets",
+          "type": "Editor"
+        }
+      ]
+    },
+    {
+      "name": "PCG",
+      "descriptor": "Plugins/PCG/PCG.uplugin",
+      "modules": [
+        {
+          "name": "PCG",
+          "type": "Runtime"
+        },
+        {
+          "name": "PCGEditor",
+          "type": "Editor"
+        },
+        {
+          "name": "PCGCompute",
+          "type": "Runtime"
+        }
+      ]
+    },
+    {
+      "name": "PythonScriptPlugin",
+      "descriptor": "Plugins/Experimental/PythonScriptPlugin/PythonScriptPlugin.uplugin",
+      "modules": [
+        {
+          "name": "PythonScriptPluginPreload",
+          "type": "Runtime"
+        },
+        {
+          "name": "PythonScriptPlugin",
+          "type": "UncookedOnly"
+        },
+        {
+          "name": "PythonScriptPluginTests",
+          "type": "Editor"
+        }
+      ]
+    }
+  ]
+}
