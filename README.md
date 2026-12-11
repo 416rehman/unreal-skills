@@ -13,6 +13,8 @@ Claude Code:
 
 This installs all seven skills as one plugin. `/plugin marketplace update unreal-skills` pulls later changes.
 
+The plugin also adds one hook: it refuses text edits (`Edit`, `Write`) to `.uasset` and `.umap` files, which are binary and would be corrupted. Change those assets through the editor's MCP tools or editor Python.
+
 Other skill-compatible clients: copy the directories under [`skills/`](skills) into the client's skill folder, for example `<project>/.agents/skills/` for Codex. Each skill is a directory containing `SKILL.md`. The skills work through a configured Unreal MCP connection. An optional standard-library Python client is included for agents with shell access.
 
 ## Choose a skill
